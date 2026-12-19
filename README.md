@@ -22,7 +22,7 @@
 
 I build web products from the front end (React, Vue) through the back end (FastAPI, Django) down to the LLM or vision layer inside them. Five-plus years of it, most of that in Dubai and Abu Dhabi.
 
-I'm a Member of Technical Staff at **Opus** (formerly AppliedAI), an AI workflow platform. I lead the engineering on **[Process Discovery](https://joelstephen.vercel.app/work/process-discovery)**, where an AI chat and a shared canvas help people map how their company works. I also led its [workflow, document, blueprint and project canvases](https://joelstephen.vercel.app/work/canvases).
+I'm a Member of Technical Staff at **Opus** (formerly AppliedAI), an AI workflow platform. I lead the engineering on **[Process Discovery](https://joelstephen.vercel.app/work/process-discovery)**, where an AI chat and a shared canvas help people map how their company works. I also led four other canvases there: [workflow, document, blueprint and project](https://joelstephen.vercel.app/work/canvases).
 
 On my own time I like products where the model *is* the product and privacy is the feature. That is why most of the repos below run on-device.
 
