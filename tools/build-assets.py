@@ -96,7 +96,7 @@ def banner(theme: str) -> str:
     a = out.append
 
     a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">')
-    a('<title id="t">Joel Stephen — Full-Stack &amp; AI Engineer</title>')
+    a('<title id="t">Joel Stephen, Member of Technical Staff at Opus</title>')
     a('<desc id="d">Animated banner: a terminal types whoami, the name Joel Stephen appears with rotating roles, and on the right a request travels from a UI card through an API card to a model card that streams tokens back.</desc>')
     a('<defs>')
     a(f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{P["bg0"]}"/><stop offset=".55" stop-color="{P["bg1"]}"/><stop offset="1" stop-color="{P["bg2"]}"/></linearGradient>')
@@ -115,7 +115,7 @@ def banner(theme: str) -> str:
     a('<clipPath id="clipWho"><rect x="0" y="0" height="40" width="0">'
       + discrete("width", fmt_steps(typewriter_steps(0.3, 11, 14, 9.6, None, None)),
                  extra='fill="freeze"') + '</rect></clipPath>')
-    roles = ["Full-Stack Engineer", "AI Engineer", "ships on-device ML in the browser", "React · Vue · FastAPI · LLM pipelines"]
+    roles = ["Member of Technical Staff", "builds shared canvases", "ships on-device ML in the browser", "React · Vue · FastAPI · LLM pipelines"]
     cw_role = 13.2  # ~0.6em at 22px mono
     slot = T / len(roles)  # 3.5 s each
     for i, r in enumerate(roles):
@@ -500,10 +500,10 @@ def timeline(theme: str) -> str:
         (2019.0, 2019.5, "Alucor", "SDE intern · Django", P["blue"], "below"),
         (2019.7, 2023.1, "RIOT", "Junior SWE · payments, migrations, Python automation", P["blue"], "above"),
         (2023.7, 2025.1, "Otani Trading", "SWE → Senior SWE · Vue, FastAPI, GraphQL, YOLOv5", P["blue"], "below"),
-        (2025.45, 2026.6, "AppliedAI", "SWE on Opus · React, Yjs, LLM pipelines", P["green"], "above"),
+        (2025.45, 2026.6, "Opus", "Canvases · React, Yjs, LLM pipelines", P["green"], "above"),
     ]
     a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">')
-    a('<title id="t">Career timeline 2015 to 2026: BITS Pilani Dubai, Alucor, RIOT, Otani Trading, AppliedAI</title>')
+    a('<title id="t">Career timeline 2015 to 2026: BITS Pilani Dubai, Alucor, RIOT, Otani Trading, Opus</title>')
     a('<defs>'
       f'<linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="{P["blue"]}"/><stop offset="1" stop-color="{P["green"]}"/></linearGradient>'
       '</defs>')
@@ -538,11 +538,11 @@ def timeline(theme: str) -> str:
         ly = y - 30 if side == "above" else y + 50
         ty = y - 16 if side == "above" else y + 36
         a(f'<line x1="{xs:.1f}" y1="{y - 6 if side == "above" else y + 6}" x2="{xs:.1f}" y2="{ty:.1f}" stroke="{col}" stroke-opacity=".5"/>')
-        anchor = "end" if name == "AppliedAI" else "start"
+        anchor = "end" if name == "Opus" else "start"
         tx = xe + 4 if anchor == "end" else xs - 4
         a(f'<text class="nm" x="{tx:.1f}" y="{ly - 4:.1f}" text-anchor="{anchor}">{name}</text>')
         a(f'<text class="ds" x="{tx:.1f}" y="{ly + 12:.1f}" text-anchor="{anchor}">{desc}</text>')
-        if name == "AppliedAI":
+        if name == "Opus":
             a(f'<circle class="now" cx="{xe:.1f}" cy="{y}" r="7" fill="{P["green"]}"/>')
             a(f'<circle cx="{xe:.1f}" cy="{y}" r="5" fill="{P["green"]}"/>')
             a(f'<text class="yr" x="{xe + 13:.1f}" y="{y + 4}" text-anchor="start" fill="{P["green"]}">now</text>')

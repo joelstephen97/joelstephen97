@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t">
-<title id="t">Career timeline 2015 to 2026: BITS Pilani Dubai, Alucor, RIOT, Otani Trading, AppliedAI</title>
+<title id="t">Career timeline 2015 to 2026: BITS Pilani Dubai, Alucor, RIOT, Otani Trading, Opus</title>
 <defs><linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#7ee787"/></linearGradient></defs>
 <style>.yr{font:500 11px 'Cascadia Code', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace;fill:#8b98a9}.nm{font:700 13px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;fill:#f0f6fc}.ds{font:400 11px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;fill:#8b98a9}.draw{stroke-dasharray:1100;stroke-dashoffset:1100;animation:draw 2.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}.fade{opacity:0;animation:fade .6s ease-out forwards}@keyframes fade{to{opacity:1}}.now{animation:now 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes now{0%,100%{transform:scale(1);opacity:.35}50%{transform:scale(1.9);opacity:0}}@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.fade{animation:none;opacity:1}.now{animation:none}}</style>
 <rect width="1200" height="170" fill="none"/>
@@ -61,8 +61,8 @@
 <rect x="1024.9" y="91" width="105.1" height="10" rx="5" fill="#7ee787" opacity=".28"/>
 <circle cx="1024.9" cy="96" r="6" fill="#0b1220" stroke="#7ee787" stroke-width="2.5"/>
 <line x1="1024.9" y1="90" x2="1024.9" y2="80.0" stroke="#7ee787" stroke-opacity=".5"/>
-<text class="nm" x="1134.0" y="62.0" text-anchor="end">AppliedAI</text>
-<text class="ds" x="1134.0" y="78.0" text-anchor="end">SWE on Opus · React, Yjs, LLM pipelines</text>
+<text class="nm" x="1134.0" y="62.0" text-anchor="end">Opus</text>
+<text class="ds" x="1134.0" y="78.0" text-anchor="end">Canvases · React, Yjs, LLM pipelines</text>
 <circle class="now" cx="1130.0" cy="96" r="7" fill="#7ee787"/>
 <circle cx="1130.0" cy="96" r="5" fill="#7ee787"/>
 <text class="yr" x="1143.0" y="100" text-anchor="start" fill="#7ee787">now</text>

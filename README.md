@@ -1,7 +1,7 @@
 <a href="https://joelstephen.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Joel Stephen — Full-Stack & AI Engineer, Abu Dhabi. A request travels from a UI card through an API card to a model that streams tokens back." width="100%">
+    <img src="assets/header-light.svg" alt="Joel Stephen, Member of Technical Staff at Opus, Abu Dhabi. A request travels from a UI card through an API card to a model that streams tokens back." width="100%">
   </picture>
 </a>
 
@@ -22,14 +22,14 @@
 
 I build web products from the front end (React, Vue) through the back end (FastAPI, Django) down to the LLM or vision layer inside them. Five-plus years of it, most of that in Dubai and Abu Dhabi.
 
-At **AppliedAI** I work on **Opus**, an enterprise AI workflow platform used by teams in finance, telecom, healthcare and AI infrastructure. I own **Process Discovery**, a multiplayer canvas built on Yjs where customers co-edit the process documentation that Opus turns into workflows, wired to Anthropic and OpenAI models. I also rewrote large parts of the n8n fork that became Opus' technical canvas, and built Opus-CX on React and Zustand.
+I'm a Member of Technical Staff at **Opus** (formerly AppliedAI), an AI workflow platform. I lead the engineering on **[Process Discovery](https://joelstephen.vercel.app/work/process-discovery)**, where an AI chat and a shared canvas help people map how their company works. I also led its [workflow, document, blueprint and project canvases](https://joelstephen.vercel.app/work/canvases).
 
 On my own time I like products where the model *is* the product and privacy is the feature. That is why most of the repos below run on-device.
 
 <table>
   <tr>
     <td><b>Now</b></td>
-    <td>Getting ScamShield 0.5 through the Chrome and Firefox stores</td>
+    <td>Writing about <a href="https://joelstephen.vercel.app/writing">fast canvases and live pages</a></td>
     <td>Growing <a href="https://usemeetingmind.vercel.app">MeetingMind</a> past its first paying users</td>
     <td>A year of Mandarin, one character at a time</td>
   </tr>
@@ -37,7 +37,7 @@ On my own time I like products where the model *is* the product and privacy is t
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" alt="Career timeline: BITS Pilani Dubai 2015 to 2019, Alucor intern 2019, RIOT 2019 to 2023, Otani Trading 2023 to 2025, AppliedAI 2025 to now" width="100%">
+  <img src="assets/timeline-light.svg" alt="Career timeline: BITS Pilani Dubai 2015 to 2019, Alucor intern 2019, RIOT 2019 to 2023, Otani Trading 2023 to 2025, Opus 2025 to now" width="100%">
 </picture>
 
 <br>
@@ -116,8 +116,8 @@ On my own time I like products where the model *is* the product and privacy is t
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/joelstephen97/personal-website">personal-website</a></h3>
-      <p>My site, with a chat agent that answers questions about my experience and projects instead of making you scroll.</p>
-      <p><code>Nuxt</code> <code>Vue</code> <code>Groq</code></p>
+      <p>My site. Every section is a canvas, and visitors can see each other's cursors and move the cards together.</p>
+      <p><code>Next.js</code> <code>React</code> <code>Cloudflare Workers</code></p>
       <p><a href="https://joelstephen.vercel.app/">Live →</a> · <a href="https://github.com/joelstephen97/personal-website">Source →</a></p>
     </td>
     <td width="50%" valign="top">
@@ -165,7 +165,7 @@ On my own time I like products where the model *is* the product and privacy is t
 
 </div>
 
-**AI layer:** Anthropic and OpenAI SDKs · Ollama · Gemini · scikit-learn models exported to ONNX or plain JS · YOLOv5 and OpenCV · Yjs / CRDT real-time collaboration · n8n · Manifest V3 extensions
+**AI layer:** Anthropic and OpenAI SDKs · Ollama · Gemini · scikit-learn models exported to ONNX or plain JS · YOLOv5 and OpenCV · Yjs / CRDT real-time collaboration · Manifest V3 extensions
 
 **Testing:** Pytest · Vitest · Cypress · Playwright
 
