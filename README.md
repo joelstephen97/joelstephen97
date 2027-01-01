@@ -1,4 +1,4 @@
-<a href="https://joelstephen.vercel.app/">
+<a href="https://joelstephen.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img src="assets/header-light.svg" alt="Joel Stephen, Member of Technical Staff at Opus, Abu Dhabi. A request travels from a UI card through an API card to a model that streams tokens back." width="100%">
@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/joelstephen.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://joelstephen.vercel.app/)
+[![Website](https://img.shields.io/badge/joelstephen.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://joelstephen.dev/)
 [![ScamShield on the Chrome Web Store](https://img.shields.io/chrome-web-store/v/fojjjofjimbfoddafoampojopijnlihl?style=for-the-badge&logo=googlechrome&logoColor=white&label=ScamShield%20on%20Chrome&color=1a73e8)](https://chromewebstore.google.com/detail/fojjjofjimbfoddafoampojopijnlihl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joelthomasstephen)
 [![Email](https://img.shields.io/badge/joel.stephen.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joel.stephen.work@gmail.com)
@@ -22,14 +22,14 @@
 
 I build web products from the front end (React, Vue) through the back end (FastAPI, Django) down to the LLM or vision layer inside them. Five-plus years of it, most of that in Dubai and Abu Dhabi.
 
-I'm a Member of Technical Staff at **Opus** (formerly AppliedAI), an AI workflow platform. I lead the engineering on **[Process Discovery](https://joelstephen.vercel.app/work/process-discovery)**, where an AI chat and a shared canvas help people map how their company works. I also led four other canvases there: [workflow, document, blueprint and project](https://joelstephen.vercel.app/work/canvases).
+I'm a Member of Technical Staff at **Opus** (formerly AppliedAI), an AI workflow platform. I lead the engineering on **[Process Discovery](https://joelstephen.dev/work/process-discovery)**, where an AI chat and a shared canvas help people map how their company works. I also led four other canvases there: [workflow, document, blueprint and project](https://joelstephen.dev/work/canvases).
 
 On my own time I like products where the model *is* the product and privacy is the feature. That is why most of the repos below run on-device.
 
 <table>
   <tr>
     <td><b>Now</b></td>
-    <td>Writing about <a href="https://joelstephen.vercel.app/writing">fast canvases and live pages</a></td>
+    <td>Writing about <a href="https://joelstephen.dev/writing">fast canvases and live pages</a></td>
     <td>Growing <a href="https://usemeetingmind.vercel.app">MeetingMind</a> past its first paying users</td>
     <td>A year of Mandarin, one character at a time</td>
   </tr>
@@ -118,7 +118,7 @@ On my own time I like products where the model *is* the product and privacy is t
       <h3>🌐 <a href="https://github.com/joelstephen97/personal-website">personal-website</a></h3>
       <p>My site. Every section is a canvas, and visitors can see each other's cursors and move the cards together.</p>
       <p><code>Next.js</code> <code>React</code> <code>Cloudflare Workers</code></p>
-      <p><a href="https://joelstephen.vercel.app/">Live →</a> · <a href="https://github.com/joelstephen97/personal-website">Source →</a></p>
+      <p><a href="https://joelstephen.dev/">Live →</a> · <a href="https://github.com/joelstephen97/personal-website">Source →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/joelstephen97/scamshield-feed">scamshield-feed</a></h3>
